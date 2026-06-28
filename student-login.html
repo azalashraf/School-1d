@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Secure Core Terminal | Dunes Public School</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Plus+Jakarta+Sans:wght@700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .auth-canvas-wrapper { min-height: 100vh; display: grid; place-items: center; padding: 2rem; background: radial-gradient(circle at top right, rgba(0,180,216,0.1), transparent); }
+        .auth-anchor-card { width: 100%; max-width: 440px; padding: 3rem 2.5rem; text-align: center; }
+        .auth-logo-space { font-family: var(--font-display); font-weight: 800; font-size: 2rem; color: var(--clr-primary); margin-bottom: 0.5rem; }
+    </style>
+</head>
+<body>
+    <div class="auth-canvas-wrapper">
+        <div class="glass-card auth-anchor-card">
+            <div class="auth-logo-space">STUDENT PORTAL</div>
+            <p style="color: #718096; font-size: 0.9rem; margin-bottom: 2rem;">Access assignments, digital class reports, and the central fee module.</p>
+            
+            <form id="studentAuthTerminalForm" action="#" method="POST">
+                <div class="input-wrapper" style="text-align: left;">
+                    <label for="studentUID">System Admission ID</label>
+                    <input type="text" id="studentUID" name="student_admission_no" class="form-control" placeholder="DPS-2026-XXXX" required>
+                </div>
+                <div class="input-wrapper" style="text-align: left; margin-top: 1.25rem;">
+                    <label for="studentPWD">Secure Account Password</label>
+                    <input type="password" id="studentPWD" name="student_password" class="form-control" placeholder="••••••••" required>
+                </div>
+                
+                <div style="display: flex; justify-content: space-between; align-items: center; margin-top: 1.25rem; font-size: 0.85rem;">
+                    <label style="display: flex; align-items: center; gap: 0.5rem; font-weight: 500; color: #4A5568;">
+                        <input type="checkbox" name="remember_session"> Remember Session
+                    </label>
+                    <a href="#" style="color: var(--clr-secondary); font-weight: 600;">Forgot Password Matrix?</a>
+                </div>
+
+                <button type="submit" class="btn btn-primary" style="width: 100%; margin-top: 2rem;">Authenticate Session</button>
+            </form>
+            <a href="index.html" style="display: inline-block; margin-top: 1.5rem; font-size: 0.9rem; color: var(--clr-primary); font-weight: 700;">➔ Return to Public Hub</a>
+        </div>
+    </div>
+</body>
+</html>

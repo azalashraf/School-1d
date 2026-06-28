@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Welcome to Dunes Public School - A Premium Institution Empowering Bright Futures Through Innovation, Academic Excellence, and Trust.">
+    <title>Dunes Public School | Excellence In Education</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="app-preloader" id="appPreloader">
+        <div class="spinner-quantum"></div>
+    </div>
+
+    <header class="main-header" id="mainHeader">
+        <div class="container nav-wrapper">
+            <a href="#home" class="brand-identity">
+                <div class="brand-logo-mark">D</div>
+                <span class="brand-text">DUNES PUBLIC SCHOOL</span>
+            </a>
+            
+            <button class="menu-toggle" id="menuToggle" aria-label="Toggle Menu Navigation">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <nav class="nav-container">
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="#home" class="nav-link active">Home</a></li>
+                    <li><a href="#about" class="nav-link">About Us</a></li>
+                    <li><a href="#gallery" class="nav-link">Gallery</a></li>
+                    <li><a href="#notifications" class="nav-link">Notifications</a></li>
+                    <li><a href="#contact" class="nav-link">Contact Us</a></li>
+                    <li><a href="student-login.html" class="nav-link pay-fee-highlight">Pay Fee</a></li>
+                    <li class="dropdown-container">
+                        <a href="#" class="nav-link dropdown-trigger" onclick="return false;">
+                            Portal Login 
+                            <svg class="chevron-icon" viewBox="0 0 24 24"><path d="M7 10l5 5 5-5z"/></svg>
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li class="dropdown-item"><a href="student-login.html">Student Login</a></li>
+                            <li class="dropdown-item"><a href="parent-login.html">Parent Login</a></li>
+                            <li class="dropdown-item"><a href="admin-login.html">School / Admin Login</a></li>
+                        </ul>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section id="home" class="hero-wrapper target-section">
+            <div class="ambient-blob blob-alpha"></div>
+            <div class="ambient-blob blob-beta"></div>
+            <div class="container hero-layout">
+                <div class="hero-content-block">
+                    <h1 class="hero-display-title">Building <span>Bright Futures</span> Through Quality Education</h1>
+                    <p class="hero-subtext">Nurturing continuous innovation, critical reasoning skillsets, and academic excellence within global students.</p>
+                    <div class="hero-actions">
+                        <a href="#admission" class="btn btn-primary">Admissions Open 2026-27</a>
+                        <a href="#about" class="btn btn-secondary">Explore History</a>
+                    </div>
+                </div>
+                <div class="hero-media-stage">
+                    <div class="illustration-canvas">
+                        <div class="canvas-accent-bar"></div>
+                        <div class="canvas-row mid"></div>
+                        <div class="canvas-row short"></div>
+                        <div class="canvas-row"></div>
+                        <div class="canvas-brand-tag">DUNES CAMPUS INFRASTRUCTURE</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="about" class="section-wrapper target-section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-badge">Our Foundation</span>
+                    <h2 class="section-title">Nurturing Legacy, Character & Success</h2>
+                </div>
+                
+                <div class="about-intro-grid">
+                    <div class="glass-card instruction-msg-card reveal-init">
+                        <div class="msg-avatar-placeholder">P</div>
+                        <h3>Principal's Message</h3>
+                        <p class="msg-text">"Education here at Dunes transcends typical textbooks. We build intuitive resilient structures enabling strategic innovation and critical discovery frameworks across our student bodies."</p>
+                        <span class="msg-author">— Dr. Alistair Vance, Ph.D.</span>
+                    </div>
+                    <div class="glass-card instruction-msg-card reveal-init" style="animation-delay: 0.1s;">
+                        <div class="msg-avatar-placeholder" style="background: var(--clr-secondary);">D</div>
+                        <h3>Director's Message</h3>
+                        <p class="msg-text">"By anchoring modern scalable systems to timeless ethical metrics, we ensure every single student experiences structured operational growth aligned with competitive international markers."</p>
+                        <span class="msg-author">— Hon. Marcus Dunes, Executive Board</span>
+                    </div>
+                </div>
+
+                <div class="core-pillars-grid">
+                    <div class="glass-card feature-card reveal-init">
+                        <div class="feature-icon-box" style="background: var(--clr-primary);">V</div>
+                        <h3>Our Vision</h3>
+                        <p>To establish globally validated education environments driving next-generation analytical, scientific, and leadership competencies.</p>
+                    </div>
+                    <div class="glass-card feature-card reveal-init">
+                        <div class="feature-icon-box" style="background: var(--clr-secondary);">M</div>
+                        <h3>Our Mission</h3>
+                        <p>Providing high-yield academic ecosystems, elite physical infrastructure networks, and deep human values tracking systems.</p>
+                    </div>
+                    <div class="glass-card feature-card reveal-init">
+                        <div class="feature-icon-box" style="background: var(--clr-accent-gold);">E</div>
+                        <h3>Academic Excellence</h3>
+                        <p>Proudly recognized within top-tier international achievement indexes with consistent placement distributions.</p>
+                    </div>
+                </div>
+
+                <div class="timeline-track reveal-init" style="margin-top: 5rem;">
+                    <h3 style="text-align: center; margin-bottom: 3rem; font-family: var(--font-display);">Milestones & Legacy</h3>
+                    <div class="timeline-node">
+                        <div class="timeline-marker"></div>
+                        <div class="glass-card timeline-card">
+                            <div class="timeline-date">2010 — Institutional Genesis</div>
+                            <p>Founded with a primary commitment to high-standard cross-disciplinary curriculum development.</p>
+                        </div>
+                    </div>
+                    <div class="timeline-node">
+                        <div class="timeline-marker"></div>
+                        <div class="glass-card timeline-card">
+                            <div class="timeline-date">2018 — Global Infrastructure Expansion</div>
+                            <p>Completed development of clean-room science environments and advanced computational learning networks.</p>
+                        </div>
+                    </div>
+                    <div class="timeline-node">
+                        <div class="timeline-marker"></div>
+                        <div class="glass-card timeline-card">
+                            <div class="timeline-date">2025 — National Merit Distinction</div>
+                            <p>Awarded Excellence in Innovation Trophy by the Global Secondary School Accreditation Council.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="admission" class="section-wrapper reveal-init" style="background: rgba(26, 54, 93, 0.02);">
+            <div class="container style-form-container">
+                <div class="section-header">
+                    <span class="section-badge">Enrollment Portal</span>
+                    <h2 class="section-title">Admission Enquiry Form (2026 - 2027)</h2>
+                    <p style="color: #4A5568; margin-top: 0.5rem;">Submit this enquiry framework to initiate formal student candidate onboarding routines.</p>
+                </div>
+                
+                <form id="dunesAdmissionForm" class="glass-card standard-portal-form" action="#" method="POST">
+                    <div class="form-grid-layout">
+                        <div class="input-wrapper">
+                            <label for="studentName">Full Student Name <span class="req">*</span></label>
+                            <input type="text" id="studentName" name="student_name" class="form-control" placeholder="Enter student's legal name" required>
+                        </div>
+                        <div class="input-wrapper">
+                            <label for="parentName">Parent / Legal Guardian Name <span class="req">*</span></label>
+                            <input type="text" id="parentName" name="parent_name" class="form-control" placeholder="Enter parent or guardian name" required>
+                        </div>
+                        <div class="input-wrapper">
+                            <label for="classApplying">Class Applying For <span class="req">*</span></label>
+                            <select id="classApplying" name="class_applying" class="form-control" required>
+                                <option value="" disabled selected>Select Target Class Range</option>
+                                <option value="primary">Primary Wing (Grades 1-5)</option>
+                                <option value="middle">Middle School (Grades 6-8)</option>
+                                <option value="senior">Senior Secondary (Grades 9-12)</option>
+                            </select>
+                        </div>
+                        <div class="input-wrapper">
+                            <label for="dateOfBirth">Date of Birth <span class="req">*</span></label>
+                            <input type="date" id="dateOfBirth" name="date_of_birth" class="form-control" required>
+                        </div>
+                        <div class="input-wrapper">
+                            <label for="mobileNumber">Primary Contact Mobile <span class="req">*</span></label>
+                            <input type="tel" id="mobileNumber" name="mobile_number" class="form-control" placeholder="e.g., +1234567890" required>
+                        </div>
+                        <div class="input-wrapper">
+                            <label for="emailAddress">Guardian Email Address <span class="req">*</span></label>
+                            <input type="email" id="emailAddress" name="email_address" class="form-control" placeholder="name@domain.com" required>
+                        </div>
+                        <div class="input-wrapper full-width-cell">
+                            <label for="residentialAddress">Permanent Residential Address <span class="req">*</span></label>
+                            <textarea id="residentialAddress" name="residential_address" class="form-control" rows="3" placeholder="Provide complete structural delivery details" required></textarea>
+                        </div>
+                    </div>
+                    <div class="form-actions-row">
+                        <button type="reset" class="btn btn-secondary">Reset Fields</button>
+                        <button type="submit" id="submitEnquiryBtn" class="btn btn-primary">Submit Secure Enquiry</button>
+                    </div>
+                </form>
+            </div>
+        </section>
+
+        <section id="gallery" class="section-wrapper target-section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-badge">Campus Portfolio</span>
+                    <h2 class="section-title">Explore Institutional Environments</h2>
+                </div>
+
+                <div class="gallery-filter-strip">
+                    <button class="filter-btn active" data-category="all">All Ecosystems</button>
+                    <button class="filter-btn" data-category="academic">Academics & Labs</button>
+                    <button class="filter-btn" data-category="infrastructure">Infrastructure</button>
+                    <button class="filter-btn" data-category="events">Events & Culture</button>
+                </div>
+
+                <div class="gallery-masonry-view" id="galleryGrid">
+                    <div class="gallery-asset-card reveal-init" data-category="academic">
+                        <div class="asset-frame media-image-bg" style="background-image: url('https://images.unsplash.com/photo-1562774053-701939374585?auto=format&fit=crop&w=600&q=80');" aria-label="Smart Classroom Facility"></div>
+                        <div class="asset-meta-overlay"><h4>Smart Classrooms</h4><p>Interactive Adaptive Environments</p></div>
+                    </div>
+                    <div class="gallery-asset-card reveal-init" data-category="academic">
+                        <div class="asset-frame media-image-bg" style="background-image: url('https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=600&q=80');" aria-label="Advanced Science Laboratory"></div>
+                        <div class="asset-meta-overlay"><h4>Robotics & Science Labs</h4><p>High-Yield Research Spaces</p></div>
+                    </div>
+                    <div class="gallery-asset-card reveal-init" data-category="academic">
+                        <div class="asset-frame media-image-bg" style="background-image: url('https://images.unsplash.com/photo-1548041333-c5dba07d58d8?auto=format&fit=crop&w=600&q=80');" aria-label="Modern Library and Resource Center"></div>
+                        <div class="asset-meta-overlay"><h4>Central Resource Library</h4><p>Over 50,000 Verified Volumes</p></div>
+                    </div>
+
+                    <div class="gallery-asset-card reveal-init" data-category="infrastructure">
+                        <div class="asset-frame media-image-bg" style="background-image: url('https://images.unsplash.com/photo-1541339907198-e08756dedf3f?auto=format&fit=crop&w=600&q=80');" aria-label="Main Campus Administration Building"></div>
+                        <div class="asset-meta-overlay"><h4>Main Campus Grounds</h4><p>Eco-Friendly High-Security Perimeter</p></div>
+                    </div>
+                    <div class="gallery-asset-card reveal-init" data-category="infrastructure">
+                        <div class="asset-frame media-image-bg" style="background-image: url('https://images.unsplash.com/photo-1587280501635-68a0e82cd5ff?auto=format&fit=crop&w=600&q=80');" aria-label="Olympic Indoor Sports Arena"></div>
+                        <div class="asset-meta-overlay"><h4>Olympic Sports Complex</h4><p>Multi-Sport Regulation Spaces</p></div>
+                    </div>
+
+                    <div class="gallery-asset-card reveal-init video-type-asset" data-category="events">
+                        <div class="asset-frame media-image-bg" style="background-image: url('https://images.unsplash.com/photo-1511578314322-379afb476865?auto=format&fit=crop&w=600&q=80');">
+                            <div class="video-play-indicator">▶</div>
+                        </div>
+                        <div class="asset-meta-overlay"><h4>Annual Function Highlights</h4><p>Video Document Archive</p></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <div class="lightbox-modal" id="lightboxModal" aria-hidden="true" role="dialog">
+            <button class="lightbox-close-btn" id="lightboxClose">&times;</button>
+            <div class="lightbox-content-holder">
+                <img id="lightboxTargetImg" src="" alt="Expanded View Element">
+            </div>
+        </div>
+
+        <section id="notifications" class="section-wrapper target-section" style="background: rgba(0, 180, 216, 0.01);">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-badge">Live Broadcasts</span>
+                    <h2 class="section-title">Digital Notice Board</h2>
+                </div>
+
+                <div class="board-search-controls">
+                    <input type="text" id="noticeSearchInput" class="form-control" placeholder="Search announcements by text keywords...">
+                    <select id="noticeFilterCategory" class="form-control">
+                        <option value="all">All Notice Tracks</option>
+                        <option value="academic">Academic Releases</option>
+                        <option value="holiday">Holiday Declarations</option>
+                        <option value="examination">Examination Timetables</option>
+                        <option value="admission">Admission Circulars</option>
+                    </select>
+                </div>
+
+                <div class="notices-board-layout" id="noticesContainer">
+                    <div class="glass-card notice-item-row reveal-init" data-type="examination">
+                        <div class="notice-date-stamp"><strong>14</strong><span>JUL '26</span></div>
+                        <div class="notice-details-block">
+                            <span class="notice-tag-indicator tag-exam">Examination</span>
+                            <h3>Mid-Term Assessment Calendars & Directives</h3>
+                            <p>Complete structural schedules along with safe examination seat metrics have been compiled for grades 6 through 12.</p>
+                            <a href="#" class="btn-download-pdf" download>Download Schedule PDF (420 KB)</a>
+                        </div>
+                    </div>
+
+                    <div class="glass-card notice-item-row reveal-init" data-type="admission">
+                        <div class="notice-date-stamp"><strong>22</strong><span>JUN '26</span></div>
+                        <div class="notice-details-block">
+                            <span class="notice-tag-indicator tag-admission">Admission</span>
+                            <h3>Extended Enrollment Timelines for Science Streams</h3>
+                            <p>Formal onboarding registrations remain accessible until next calendar cycle close. Late fee criteria will be systematically enforced.</p>
+                            <a href="#" class="btn-download-pdf" download>Download Circular PDF (180 KB)</a>
+                        </div>
+                    </div>
+
+                    <div class="glass-card notice-item-row reveal-init" data-type="holiday">
+                        <div class="notice-date-stamp"><strong>04</strong><span>JUL '26</span></div>
+                        <div class="notice-details-block">
+                            <span class="notice-tag-indicator tag-holiday">Holiday</span>
+                            <h3>Institutional Recess: Summer Break Notice</h3>
+                            <p>The main campus will transition to minimal operations layout during the seasonal high heat index cycle. Normal class schedules resume promptly.</p>
+                            <a href="#" class="btn-download-pdf" download>Download Recess Notice PDF (110 KB)</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="section-wrapper target-section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-badge">Reach Out</span>
+                    <h2 class="section-title">Connect with Admissions Hub</h2>
+                </div>
+
+                <div class="contact-block-grid">
+                    <div class="glass-card contact-meta-panel reveal-init">
+                        <h3>Campus Headquarters</h3>
+                        <p class="meta-detail-row"><strong>📍 Address:</strong> Sector 14, Educational Zone, Corporate Heights</p>
+                        <p class="meta-detail-row"><strong>📞 Primary Desk:</strong> +1 (555) 019-8800</p>
+                        <p class="meta-detail-row"><strong>✉ Email Desk:</strong> registrar@dunespublic.edu</p>
+                        <p class="meta-detail-row"><strong>🕒 Operations:</strong> Monday - Saturday (08:00 AM - 03:30 PM)</p>
+                        <p class="meta-detail-row" style="color: var(--clr-accent-orange);"><strong>🚨 Emergency Route:</strong> +1 (555) 019-9911</p>
+                        
+                        <div class="map-embed-frame">
+                            <div class="map-inner-mock">
+                                <span>[Secure Google Maps Module Satellite Pipeline Frame]</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="glass-card contact-form-panel reveal-init" style="animation-delay: 0.1s;">
+                        <h3>Direct Communication Console</h3>
+                        <form id="dunesGeneralContactForm" action="#" method="POST" style="margin-top: 1.5rem;">
+                            <div class="input-wrapper">
+                                <label for="contactName">Your Name</label>
+                                <input type="text" id="contactName" name="contact_name" class="form-control" placeholder="Enter full name" required>
+                            </div>
+                            <div class="input-wrapper" style="margin-top: 1rem;">
+                                <label for="contactEmail">Your Email Address</label>
+                                <input type="email" id="contactEmail" name="contact_email" class="form-control" placeholder="name@domain.com" required>
+                            </div>
+                            <div class="input-wrapper" style="margin-top: 1rem;">
+                                <label for="contactMessage">Message / Concern Details</label>
+                                <textarea id="contactMessage" name="contact_message" class="form-control" rows="4" placeholder="Type query details clearly here..." required></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-primary" style="margin-top: 1.5rem; width: 100%;">Transmit Secure Frame</button>
+                        </form>
+                    </div>
+                </div>
+
+                <div class="faq-accordion-block reveal-init">
+                    <h3 style="text-align: center; margin-bottom: 2.5rem; font-family: var(--font-display);">Frequently Answered Matrices (FAQ)</h3>
+                    <div class="faq-node">
+                        <button class="faq-trigger-btn">What documentation parameters define structural admission routines? <span class="faq-icon">+</span></button>
+                        <div class="faq-body-content"><p>Verified birth registries, official academic transfer certifications from former systems, and authentic local identity indices must accompany initial paperwork.</p></div>
+                    </div>
+                    <div class="faq-node">
+                        <button class="faq-trigger-btn">How does the integrated billing system securely track online payments? <span class="faq-icon">+</span></button>
+                        <div class="faq-body-content"><p>All fee operations route strictly behind encrypted sessions in the Student ERP portal. Direct outward connections utilize secure bank links.</p></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="global-footer">
+        <div class="container footer-grid">
+            <div class="footer-column">
+                <h4 class="brand-text" style="-webkit-text-fill-color: #FFFFFF; font-size: 1.4rem;">DUNES PUBLIC SCHOOL</h4>
+                <p style="margin-top: 1rem; font-size: 0.9rem; color: rgba(255,255,255,0.6); line-height: 1.7;">Pioneering next-generation academic paradigms through elite infrastructural engineering and globally verified educational frameworks.</p>
+            </div>
+            <div class="footer-column">
+                <h4>Quick Operations</h4>
+                <ul class="footer-links-list">
+                    <li><a href="#home">Home Base Terminal</a></li>
+                    <li><a href="#about">About Core Legacy</a></li>
+                    <li><a href="#gallery">Media Portfolio</a></li>
+                    <li><a href="#notifications">Digital Notice Board</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h4>Newsletter Channel</h4>
+                <p style="font-size: 0.85rem; color: rgba(255,255,255,0.5); margin-bottom: 1rem;">Subscribe to receive automated high-yield administrative broadcasts.</p>
+                <form id="dunesNewsletterForm" action="#" method="POST" class="footer-news-form">
+                    <input type="email" class="form-control" placeholder="your-email@domain.com" required aria-label="Newsletter Email Input">
+                    <button type="submit" class="footer-news-btn">➔</button>
+                </form>
+            </div>
+        </div>
+
+        <div class="container footer-bottom-meta">
+            <div class="social-links-row">
+                <a href="#" class="social-icon-anchor" aria-label="Connect via Facebook">Facebook</a>
+                <a href="#" class="social-icon-anchor" aria-label="Connect via Instagram">Instagram</a>
+                <a href="#" class="social-icon-anchor" aria-label="Connect via YouTube">YouTube</a>
+            </div>
+            <p>&copy; 2026 Azal & Aquib Tech All right reserved .</p>
+        </div>
+
+        <div class="attribution-credit-bar">
+            <div class="attribution-sliding-track">
+                <span>System Architecture Engineered & Formulated by **Azal**</span>
+                <span class="divider-dot">•</span>
+                <span>Contact Developer on mdazalashraf@gmail.com</span>
+                <span class="divider-dot">•</span>
+                <span>Enterprise Database Integration Framework Ready</span>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
